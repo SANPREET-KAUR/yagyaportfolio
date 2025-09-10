@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yagya Arora | Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(13, 17, 23, 0.8);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      z-index: 1000;
+    }
+
+    nav h2 {
+      font-size: 22px;
+      color: #58a6ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f472b6;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #0d1117, #161b22);
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      color: #58a6ff;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin-bottom: 30px;
+      color: #c9d1d9;
+    }
+
+    .hero .btns {
+      display: flex;
+      gap: 20px;
+    }
+
+    .hero .btns a {
+      background: #58a6ff;
+      color: #0d1117;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #58a6ff;
+    }
+
+    .hero .btns a:hover {
+      background: #f472b6;
+      box-shadow: 0 0 20px #f472b6;
+      color: #fff;
+    }
+
+    /* Section */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 28px;
+      color: #f472b6;
+    }
+
+    /* Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #58a6ff;
+      box-shadow: 0 0 20px #58a6ff33;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #58a6ff;
+    }
+
+    /* Contact */
+    .contact p {
+      text-align: center;
+      font-size: 18px;
+      color: #c9d1d9;
+    }
+
+    .contact a {
+      color: #58a6ff;
+      font-weight: 500;
+    }
+
+    .contact a:hover {
+      color: #f472b6;
+    }
+
+    /* Footer */
+    footer {
+      background: #161b22;
+      color: #8b949e;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>Yagya Arora</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Hello, I'm Yagya 👋</h1>
+    <p>A passionate Computer Science student at Chitkara University, building software and IoT solutions to solve real-world problems.</p>
+    <div class="btns">
+      <a href="#projects">View Projects</a>
+      <a href="#contact">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p style="max-width:800px; margin:auto; text-align:center; font-size:18px; color:#c9d1d9;">
+      I’m a second-year Computer Science student at Chitkara University, serving as the Class Representative. 
+      Skilled in C, C++, Java, JavaScript, and React, I’m passionate about building innovative, 
+      user-focused software. My IoT project, a Medicine Dispenser, was selected under DICE as a top project. 
+      I love leadership, hackathons, and solving real-world problems with code.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Languages</h3><p>C, C++, Java, JavaScript, HTML, CSS</p></div>
+      <div class="card"><h3>Frontend</h3><p>React.js</p></div>
+      <div class="card"><h3>Backend</h3><p>Node.js, Express.js (Learning)</p></div>
+      <div class="card"><h3>Tools</h3><p>GitHub, VS Code, Postman</p></div>
+      <div class="card"><h3>Other Areas</h3><p>IoT, UI/UX, Leadership, Public Speaking</p></div>
+      <div class="card"><h3>Soft Skills</h3><p>Teamwork, Problem Solving, Communication</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>💊 IoT Medicine Dispenser</h3>
+      <p>
+        Built an automated IoT-based dispenser using Arduino & sensors to remind and deliver medicines 
+        on time. Selected as a top project under <b>DICE</b>. 
+      </p>
+      <p><b>Tech:</b> Arduino, Sensors, Embedded C++</p>
+    </div>
+    <div class="card">
+      <h3>🍴 Restaurant App</h3>
+      <p>
+        A full-stack MERN application for browsing menus, placing orders, and managing restaurants. 
+        Includes authentication & responsive UI.
+      </p>
+      <p><b>Tech:</b> React, Node.js, MongoDB, Express</p>
+    </div>
+    <div class="card">
+      <h3>🎬 Movie Recommender System</h3>
+      <p>
+        Machine Learning project that recommends movies based on user similarity & content-based 
+        filtering. 
+      </p>
+      <p><b>Tech:</b> Python, Pandas, Scikit-learn</p>
+    </div>
+    <div class="card">
+      <h3>🌐 Portfolio Website</h3>
+      <p>
+        This personal portfolio site designed with a modern dark UI, glassmorphism effects, and 
+        responsive layout.
+      </p>
+      <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="grid">
+      <div class="card"><h3>“Wolfs of Ninja Street”</h3><p>Awarded at Phosphene for coding excellence</p></div>
+      <div class="card"><h3>Top IoT Project</h3><p>Recognized under the DICE Program</p></div>
+      <div class="card"><h3>Class Representative</h3><p>Trusted leader for over 1 year</p></div>
+      <div class="card"><h3>Hackathons</h3><p>Active participant in coding events</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yagya2324.be23@chitkara.edu.in">yagya2324.be23@chitkara.edu.in</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Yagya Arora | Portfolio</p>
+  </footer>
+
+</body>
+</html>
